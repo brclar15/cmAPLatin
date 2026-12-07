@@ -156,7 +156,7 @@ nec prosunt domino, quae prosunt omnibus, artes!'
 
 [^18]: _utque....sic_ : *ut....sic* is a common way to set up a **simile**, as is *qualis...talis*
 
-[^19]: _saepes_ : *saeps, -is* (f) is "thorns"
+[^19]: _saepes_ : *saeps, -is* (f) is "hedges"
 
 [^20]: _sub luce_ : *in the morning*, a common Latin expression
 
