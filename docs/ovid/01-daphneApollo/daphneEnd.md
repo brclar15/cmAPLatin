@@ -54,7 +54,7 @@ victa labore fugae spectans Peneidas[^24] undas
 
 qua[^27] nimium placui, mutando perde figuram!'
 
-[quae[^28] facit ut laedar mutando perde figuram.]
+[quae[^28] facit ut laedar, mutando perde figuram.]
 
 vix prece finita torpor gravis occupat artus,
 
